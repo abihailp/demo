@@ -1,0 +1,15 @@
+{
+	"command": "node start.mjs",
+	"build_path": ".",
+	"scripts": {
+		"build": "pnpm build"
+	},
+	"stack": "node20",
+	"env_variables": {
+		"VITE_DEPLOYMENT_TARGET": "node",
+		"VITE_MEDUSA_BACKEND_URL": "https://waba-tees.com",
+		"VITE_MEDUSA_PUBLISHABLE_KEY": "pk_038d27e1657d1a270392ae1bff5099419b1663b5f5eef8e80da84cf909b93f2d",
+		"VITE_PUBLIC_STRIPE_KEY": "pk_live_51UeWc44Y26kt1eJZ9RWF42tkAdet14fgDRf6zQmlF5aF38IJ1XKBvxCW3Skxy4dg6456H9C1QJYLZ4mpoYuoRQEt000sxDNdLu"
+	},
+	"memory": 512
+}

@@ -1,0 +1,9 @@
+node_modules
+.DS_Store
+*.local
+.env
+.nitro/
+.vercel/
+.tanstack/
+.netlify
+static-routes.json
